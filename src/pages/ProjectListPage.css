@@ -1,0 +1,40 @@
+.goalsPage { min-height: 100vh; padding: 56px 24px 80px; background: #fbfdff; color: #183153; }
+.goalsPanel { width: min(100%, 1180px); margin: 0 auto; }
+.goalsHeader { display: flex; align-items: end; justify-content: space-between; gap: 24px; margin-bottom: 24px; }
+.headerContent { display: grid; gap: 8px; }
+.title { margin: 0; color: #142c4d; font-size: clamp(32px, 4vw, 42px); font-weight: 800; letter-spacing: -.04em; }
+.headerDescription { margin: 0; color: #6d7f98; font-size: 16px; }
+.primaryButton { display: inline-flex; align-items: center; gap: 8px; flex: 0 0 auto; padding: 15px 22px; border-radius: 10px; background: #1467e8; box-shadow: 0 8px 17px rgba(20, 103, 232, .22); color: #fff; font-size: 16px; font-weight: 700; text-decoration: none; transition: transform .18s ease, box-shadow .18s ease, background .18s ease; }
+.primaryButton:hover { background: #075bd9; box-shadow: 0 11px 22px rgba(20, 103, 232, .28); transform: translateY(-1px); }
+.primaryButton:focus-visible, .goalCard:focus-visible { outline: 3px solid #8bc2ff; outline-offset: 3px; }
+.buttonIcon { font-size: 22px; font-weight: 400; line-height: 1; }
+.goalSummaryPanel { display: grid; grid-template-columns: repeat(3, 1fr); margin-bottom: 32px; border: 1px solid #dce8f6; border-radius: 12px; background: #fff; box-shadow: 0 8px 26px rgba(31, 74, 125, .035); }
+.summaryItem { display: grid; align-content: center; min-height: 130px; padding: 25px 58px; gap: 8px; }
+.summaryItem + .summaryItem { border-left: 1px solid #e3edf8; }
+.summaryLabel { color: #617491; font-size: 14px; font-weight: 700; }
+.summaryValue { color: #132e54; font-size: 42px; font-weight: 800; letter-spacing: -.04em; line-height: 1; }
+.summaryValue small { margin-left: 8px; color: #506987; font-size: 15px; letter-spacing: 0; }
+.summaryValue em { color: #183153; font-size: 28px; font-style: normal; }
+.nearDueSummary { grid-template-columns: auto 1fr; align-items: end; }
+.nearDueSummary .summaryLabel { grid-column: 1 / -1; }
+.nearDueSummary .dueBadge { justify-self: end; margin-bottom: 5px; }
+.goalListSection { display: grid; gap: 16px; }
+.goalListHeading { display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+.goalListHeading h2 { margin: 0; color: #142c4d; font-size: 25px; letter-spacing: -.035em; }
+.sortControl { display: inline-flex; align-items: center; gap: 8px; color: #6d7f98; font-size: 13px; font-weight: 700; }
+.sortControl select { padding: 10px 37px 10px 13px; border: 1px solid #d2dfef; border-radius: 9px; background: #fff; color: #48617f; font: inherit; cursor: pointer; }
+.goalList { display: grid; gap: 12px; }
+.goalCard { display: grid; grid-template-columns: minmax(0, 1fr) 330px 18px; align-items: center; gap: 18px; min-height: 142px; padding: 23px 32px; border: 1px solid #dfebf8; border-radius: 10px; background: #fff; box-shadow: 0 4px 16px rgba(31, 74, 125, .045); color: inherit; text-decoration: none; transition: border-color .18s ease, box-shadow .18s ease, transform .18s ease; }
+.goalCard:hover { border-color: #bdd7fa; box-shadow: 0 10px 27px rgba(31, 85, 147, .11); transform: translateY(-2px); }
+.goalCardContent { display: grid; min-width: 0; gap: 6px; }
+.goalName { overflow: hidden; color: #1b3556; font-size: 20px; font-weight: 800; text-overflow: ellipsis; white-space: nowrap; }
+.goalSummary { overflow: hidden; color: #71819a; font-size: 14px; line-height: 1.55; text-overflow: ellipsis; white-space: nowrap; }
+.achievementCriteria { overflow: hidden; color: #71819a; font-size: 14px; line-height: 1.55; text-overflow: ellipsis; white-space: nowrap; }
+.achievementCriteria strong { margin-right: 6px; color: #496483; }
+.goalMeta { display: flex; align-items: center; gap: 18px; color: #7587a0; font-size: 13px; font-weight: 600; }
+.dueBadge { display: inline-flex; width: fit-content; padding: 6px 12px; border-radius: 999px; font-size: 12px; font-weight: 800; line-height: 1; }
+.dueBadge.urgent { background: #fff0db; color: #df5b1f; }.dueBadge.upcoming { background: #eaf2ff; color: #2270dc; }.dueBadge.overdue { background: #fff0f1; color: #df4452; }.dueBadge.neutral { background: #f0f4f8; color: #71819a; }
+.goalCardProgress { display: grid; gap: 9px; }.progressLabel { display: flex; justify-content: space-between; color: #71819a; font-size: 13px; font-weight: 700; }.progressLabel b { color: #08aa76; font-size: 18px; }.progressTrack { display: block; height: 7px; overflow: hidden; border-radius: 100px; background: #e8eef5; }.progressTrack i { display: block; height: 100%; border-radius: inherit; background: linear-gradient(90deg, #1fc98c, #08af77); }.taskCount { color: #62748e; font-size: 14px; font-weight: 700; text-align: right; }.goalArrow { color: #6480a8; font-size: 28px; font-weight: 300; line-height: 1; }
+.successMessage { margin: 0 0 18px; padding: 12px 15px; border-radius: 8px; background: #e8faf1; color: #16815c; font-size: 14px; font-weight: 700; }.infoMessage { padding: 54px 0; color: #657a96; text-align: center; }.errorBox { padding: 18px; border: 1px solid #f4c5cb; border-radius: 9px; background: #fff6f7; }.errorMessage { margin: 0 0 12px; color: #d23e4b; font-size: 14px; }.retryButton { padding: 8px 13px; border: 0; border-radius: 6px; background: #183b68; color: #fff; font-weight: 700; cursor: pointer; }
+.emptyState { padding: 74px 24px; border: 1px dashed #cdddf0; border-radius: 10px; color: #71839b; text-align: center; }.emptyState span { display: block; color: #4386dd; font-size: 34px; }.emptyState p { margin: 10px 0 5px; color: #29496e; font-weight: 800; }.emptyState small { font-size: 13px; }
+@media (max-width: 760px) { .goalsPage { padding: 30px 16px 48px; }.goalsHeader { align-items: flex-start; flex-direction: column; margin-bottom: 20px; }.primaryButton { width: 100%; justify-content: center; }.goalSummaryPanel { grid-template-columns: 1fr; margin-bottom: 26px; }.summaryItem { min-height: auto; padding: 20px; }.summaryItem + .summaryItem { border-top: 1px solid #e3edf8; border-left: 0; }.nearDueSummary { grid-template-columns: auto 1fr; }.goalListHeading { align-items: flex-start; flex-direction: column; gap: 12px; }.goalCard { grid-template-columns: minmax(0, 1fr) 12px; gap: 12px; min-height: 0; padding: 18px; }.goalCardProgress { grid-column: 1 / -1; }.goalName { font-size: 16px; }.goalSummary, .achievementCriteria { font-size: 13px; }.goalMeta { gap: 9px; margin-top: 2px; font-size: 12px; }.goalArrow { font-size: 22px; } }

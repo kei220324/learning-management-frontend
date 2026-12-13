@@ -1,0 +1,119 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f5f6f8;
+  font-family: sans-serif;
+}
+
+.projectCreatePage {
+  min-height: 100vh;
+  padding: 40px;
+}
+
+.projectCreateCard {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 40px;
+  background: #ffffff;
+  border: 1px solid #d9dee5;
+  border-radius: 10px;
+}
+
+.projectCreateTitle {
+  margin: 4px 0 8px;
+  font-size: 32px;
+  font-weight: bold;
+}
+
+.projectCreateMessage {
+  margin-bottom: 30px;
+  font-size: 16px;
+  color: #555;
+}
+
+.projectCreateEyebrow {
+  margin: 0;
+  color: #4f46e5;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+}
+
+.projectCreateFormGroup {
+  margin-bottom: 20px;
+}
+
+.projectCreateLabel {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.projectCreateInput,
+.projectCreateTextarea {
+  width: 100%;
+  border: 1px solid #cfd6de;
+  border-radius: 6px;
+  font-size: 16px;
+  padding: 10px;
+}
+
+.projectCreateTextarea {
+  min-height: 100px;
+  resize: none;
+}
+
+.projectCreateHelp {
+  margin: 8px 0 0;
+  color: #64748b;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.projectCreateButton {
+  padding: 10px 20px;
+  background: #2f73ff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.projectCreateActions {
+  display: flex;
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.projectCreateBackButton {
+  padding: 10px 20px;
+  background: #e5e7eb;
+  color: #333;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.projectCreateButton:hover {
+  opacity: 0.9;
+}
+
+.errorMseeage {
+  margin: 0 0 12px;
+  color: #d93025;
+  font-size: 14px;
+}
+
+.fieldError {
+  margin-top: 4px;
+  color: #d93025;
+  font-size:14px;
+}
+
+  

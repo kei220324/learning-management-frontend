@@ -1,0 +1,55 @@
+body {
+  margin: 0;
+  min-height: 100vh;
+}
+
+/* 背景 */
+.page {
+  min-height: 100vh;
+  padding: 56px 16px;
+  background: #ffffff;
+  color: #111827;
+}
+
+.pageContainer {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* 外枠カード */
+.card {
+  width: 100%;
+  background: #ffffff;
+  border: 1px solid #e6eef8;
+  border-radius: 12px;
+  box-shadow: 0 0 0 1px rgba(10, 37, 64, 0.02);
+  overflow: hidden;
+}
+
+/* テーブル */
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+
+.table thead th {
+  padding: 18px 22px;
+  background: #ffffff;
+  border-bottom: solid 1px #e6eef8;
+  text-align: left;
+  font-size: 18px;
+  font-weight: 800;
+}
+
+.table tbody td {
+  padding: 18px 22px;
+  border-bottom: solid 1px #e6eef8;
+  font-size: 18px;
+  vertical-align: middle;
+}
+
+.table tbody tr:hover {
+  background: #f8fbff;
+}
